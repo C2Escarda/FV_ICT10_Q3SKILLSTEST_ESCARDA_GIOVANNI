@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKILLS TEST: SIGNING IN</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>THE Sign-in website!</h1>
+
+        <label for="score1">Username</label>
+        <input type="text" id="Username" min="1" max="100">
+
+        <label for="score2">Password:</label>
+        <input type="password" id="Password" min="8" max="100">
+
+        <button py-click="Signing_in">Sign-in!</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script type="py" src="main.py">
+    </script>
+</body>
+</html>
